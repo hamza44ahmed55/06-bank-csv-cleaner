@@ -2,6 +2,9 @@
 
 Project 6 of 100. The idea: **errors**.
 
+Live page: https://hamza44ahmed55.github.io/06-bank-csv-cleaner/ (the same cleaner in the
+browser, in Arabic and English, for a phone).
+
 A bank exports a month of transactions and every script that touches the file dies on row 147:
 an amount written `1.250,50`, a date `03/04/2026`, a row with two cells where there should be
 four. The usual fix is to open it by hand, delete the offending rows and lose track of what was
