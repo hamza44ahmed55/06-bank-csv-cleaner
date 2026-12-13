@@ -1,0 +1,105 @@
+{
+ "delimiter": ",",
+ "preamble": 3,
+ "blank": 0,
+ "kept": [
+  {
+   "line": 5,
+   "date": "2026-12-01",
+   "description": "سوبر ماركت تجريبي",
+   "amount": "-245.50",
+   "balance": "10754.50",
+   "exported_description": "سوبر ماركت تجريبي"
+  },
+  {
+   "line": 6,
+   "date": "2026-12-02",
+   "description": "مرتب تجريبي",
+   "amount": "3000.00",
+   "balance": "13754.50",
+   "exported_description": "مرتب تجريبي"
+  },
+  {
+   "line": 7,
+   "date": "2026-12-02",
+   "description": "مطعم تجريبي",
+   "amount": "-120.00",
+   "balance": "13634.50",
+   "exported_description": "مطعم تجريبي"
+  },
+  {
+   "line": 8,
+   "date": "2026-12-03",
+   "description": "ATM تجريبي",
+   "amount": "-500.00",
+   "balance": "13134.50",
+   "exported_description": "ATM تجريبي"
+  },
+  {
+   "line": 12,
+   "date": "2026-12-06",
+   "description": "=HYPERLINK(\"http://example.invalid\",\"اضغط\")",
+   "amount": "-1.00",
+   "balance": "12746.50",
+   "exported_description": "'=HYPERLINK(\"http://example.invalid\",\"اضغط\")"
+  },
+  {
+   "line": 13,
+   "date": "2026-12-07",
+   "description": "كاش تجريبي",
+   "amount": "-1250.50",
+   "balance": "11495.50",
+   "exported_description": "كاش تجريبي"
+  },
+  {
+   "line": 14,
+   "date": "2026-12-08",
+   "description": "شراء تجريبي",
+   "amount": "1250.50",
+   "balance": "10245.00",
+   "exported_description": "شراء تجريبي"
+  }
+ ],
+ "problems": [
+  {
+   "line": 9,
+   "cells": [
+    "2026-12-04",
+    "",
+    "-75.00",
+    "13059.50"
+   ]
+  },
+  {
+   "line": 10,
+   "cells": [
+    "2026-12-05",
+    "مخبز تجريبي",
+    "abc",
+    "13059.50"
+   ]
+  },
+  {
+   "line": 11,
+   "cells": [
+    "2026-02-30",
+    "سداد تجريبي",
+    "-300.00",
+    "12759.50"
+   ]
+  },
+  {
+   "line": 15,
+   "cells": [
+    "2026-12-09",
+    "سداد قرض تجريبي"
+   ]
+  }
+ ],
+ "problem_lines": [
+  9,
+  10,
+  11,
+  15
+ ]
+}
